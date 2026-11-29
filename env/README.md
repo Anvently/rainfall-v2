@@ -1,6 +1,6 @@
 # Setting up python env
 
-In ./env folder :
+In this folder :
 ```
 python3 -m venv ./venv
 source .venv/bin/activate
